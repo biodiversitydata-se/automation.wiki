@@ -1,0 +1,36 @@
+Welcome to the automation wiki!
+
+# Development environment setup
+
+Prerequisite: Ubuntu 20.04
+
+The script `bin/install_microstack.sh` will install [MicroStack](https://microstack.run/) on your machine.
+The script will also install a Python virtual environment CLI.
+
+Prior to running `bin/install_microstack.sh` do
+
+`cp etc/microstack.cfg.sample etc/microstack.cfg`
+
+and change any default options according to your preferences. 
+
+To access OpenStack commands and enable execution of Ansible scripts execute
+
+`. mscli`
+
+in a terminal.
+
+## Useful commands
+
+To disable MicroStack and free resource:
+
+`sudo snap disable microstack`
+
+To enable: 
+
+`sudo snap enable microstack`
+
+To remove and start afresh:
+
+`sudo snap remove --purge microstack`
+
+ 

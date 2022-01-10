@@ -35,6 +35,6 @@ To remove and start afresh:
 
  To remotely access the MicroStack web interface from another computer:
 
-`sudo ssh -N -L 8001:10.20.20.1:443 <machine_running_microstack>`
+`sudo ssh -N -L 8001:10.20.20.1:443 $USER@<machine_running_microstack>`
 
 Then point your browser at https://localhost:8001

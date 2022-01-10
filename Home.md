@@ -33,4 +33,8 @@ To remove and start afresh:
 
 `sudo snap remove --purge microstack`
 
- 
+ To remotely access the MicroStack web interface from another computer:
+
+`sudo ssh -N -L 8001:10.20.20.1:443 <machine_running_microstack>`
+
+Then point your browser at https://localhost:8001

@@ -9,6 +9,7 @@ Previously reported that Solr was down.
 - 2022-06-02 
 
 # Reported from a user
+user is -> ma.pr
 
 ## Date 2022-08-18
 - Inkommet mail från en användare

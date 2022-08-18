@@ -1,8 +1,8 @@
 # Solr
 - https://solr.apache.org/ 
 
-# History
-Previously reported that Solr was down.
+# History of errors
+Previously reported by ma.pr that Solr was down.
 
 - 2022-04-21 
 - 2022-04-26

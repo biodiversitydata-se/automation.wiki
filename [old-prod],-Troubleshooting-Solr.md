@@ -1,6 +1,10 @@
 # Solr
 - https://solr.apache.org/ 
 
+# History, 
+- 21-04, 
+- 26-04 
+- 02-06
 
 # Reported 
 

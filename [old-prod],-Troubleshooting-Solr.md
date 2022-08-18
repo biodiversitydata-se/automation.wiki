@@ -2,13 +2,15 @@
 - https://solr.apache.org/ 
 
 # History
+Previously reported that Solr was down.
+
 - 2022-04-21 
 - 2022-04-26
 - 2022-06-02 
 
-# Reported 
+# Reported from a user
 
-## 2022-08-18
+## Date 2022-08-18
 - Inkommet mail från en användare
 - "Såg fö. att occurrence search inte fungerar just nu (men ni kanske håller på med något där):" 
 - Error is 'No live SolrServers available to handle this request'

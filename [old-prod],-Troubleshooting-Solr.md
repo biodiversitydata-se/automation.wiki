@@ -19,10 +19,10 @@ https://records.biodiversitydata.se/occurrences/search?taxa=alces+alces
 ```
 
 
-# Problem - Solr seems to be down
-- [old-prod], bas-main
+### Problem - Solr seems to be down
+- [old-prod], log into bas-main, user = ubuntu
 
-We identify Solr containers with:
+We identify Solr containers with: `docker service ls | grep solrcloud`
 
 ```
 ubuntu@bas-main:~$ docker service ls | grep solrcloud
@@ -33,7 +33,7 @@ z745ywqiepyj   beta_solr4                replicated   1/1        bioatlas/ala-so
 
 ```
 
-Indicators
+#### Indicators
 
 - Not much memory is used on the hosts where the Solr containers are running
 - (The opposite could probably also be true.)
@@ -59,31 +59,63 @@ Swap:          23Gi       4.7Gi        19Gi
 
 - A number of restarts detected
 
-Like:
+Like: Where `xfe4rcdynijc`is the ID of the container running on beta_solr1 
+```
 ubuntu@bas-main:~$ docker service ps xfe4rcdynijc
 ID             NAME               IMAGE                         NODE      DESIRED STATE   CURRENT STATE           ERROR     PORTS
 hy1wr1z7yk52   beta_solr1.1       bioatlas/ala-solrcloud:v0.1   solr-1    Running         Running 16 hours ago              
 migl33nesfou    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 16 hours ago             
 dnj6cd1hlysm    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 17 hours ago             
 p4h21herakvd    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 9 days ago               
+```
 
 
-Compared to:
+Compared to: Where `oi45lj5g9p1t`is the ID of the container running on beta_solr2
+
+```
 ubuntu@bas-main:~$ docker service ps oi45lj5g9p1t
 ID             NAME           IMAGE                         NODE      DESIRED STATE   CURRENT STATE         ERROR     PORTS
 lybf08w1q8uw   beta_solr2.1   bioatlas/ala-solrcloud:v0.1   solr-2    Running         Running 3 weeks ago             
 
+```
 
-Action taken:
-
-(Reload Solar containers)
+# Action taken to fix the issue
+- Reload the Solr containers on beta_solr3 and beta_solr1
 
 ubuntu@bas-main:~$ docker service update --force 0ezqo9t4diq5
 
 ubuntu@bas-main:~$ docker service update --force xfe4rcdynijc
 
 
+##  Check again
+- docker service ps xfe4rcdynijc
+- docker service ps 0ezqo9t4diq5
 
-Room for improvement:
+```
+ubuntu@bas-main:~$ docker service ps xfe4rcdynijc
+ID             NAME               IMAGE                         NODE      DESIRED STATE   CURRENT STATE           ERROR     PORTS
+rpjdro0j0gbn   beta_solr1.1       bioatlas/ala-solrcloud:v0.1   solr-1    Running         Running 3 hours ago               
+hy1wr1z7yk52    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 3 hours ago              
+migl33nesfou    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 20 hours ago             
+dnj6cd1hlysm    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 20 hours ago             
+p4h21herakvd    \_ beta_solr1.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 9 days ago   
+```
 
-- Find out how to check operaiton of Solr nodes directly.
+AND
+
+```
+ubuntu@bas-main:~$ docker service ps 0ezqo9t4diq5
+ID             NAME               IMAGE                         NODE      DESIRED STATE   CURRENT STATE           ERROR     PORTS
+8as7ycjmhcpn   beta_solr3.1       bioatlas/ala-solrcloud:v0.1   solr-1    Running         Running 3 hours ago               
+ctm1aa43iszv    \_ beta_solr3.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 3 hours ago              
+jqwjm4m4dkn5    \_ beta_solr3.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 20 hours ago             
+vz6jbpdn2w4x    \_ beta_solr3.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 20 hours ago             
+glqm5b9r7787    \_ beta_solr3.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdown        Shutdown 9 days ago 
+```
+
+
+
+
+# Room for improvement:
+
+- Find out how to check operation of the Solr nodes directly.

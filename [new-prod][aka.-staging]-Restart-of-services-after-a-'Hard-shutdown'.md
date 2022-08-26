@@ -21,7 +21,7 @@
 
 ### verify the startup
 
-#### Manager : Check the GlusterFS
+#### On Manager-1  : Check the GlusterFS
 
 ####  GlusterFS
 - Troubleshoot GlusteFS after

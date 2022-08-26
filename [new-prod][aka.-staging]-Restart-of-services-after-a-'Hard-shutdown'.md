@@ -18,6 +18,11 @@
 - docker-daemon should be running
 - 'GlusterFS' should be running
 
+
+### verify the startup
+
+#### Manager : Check the GlusterFS
+
 ####  GlusterFS
 - Troubleshoot GlusteFS after
 - become root (`sudo -i`) 
@@ -59,6 +64,4 @@ Uuid: bedc25c2-12bf-452a-97fc-2d23f2c4bc68
 State: Peer in Cluster (Connected)
 root@uat-manager-1:~
 ```
-
-### verify the startup
 

@@ -118,7 +118,7 @@ Inode Count          : 417333248
 Free Inodes          : 412149715         
 ```
 
-### verify-2 - check memory consumption and disks
+### verify-2 - check RAM-usage and volumes
 - check the memory-consumption on; manager-1, manager-2 and manager-3 
 - run `free -h`
 

@@ -7,11 +7,13 @@
 - Login to the web-admin interface 
 - Overview of instances, here you can see all your machines
 
-## Start the machines in order : first 6 machines
+## Start the machines in order : first 6 machines (out of 18, see the web-admin page) 
 - start with 6 machines:
 
-1. checkbox for these 6 machines : access-1, access-2 and nagios +  manager-1, manager-2 and manager-3
-2. the 'uat-connect' is running our VPN.
+1. cloud-provider: web admin
+2. checkbox for these 6 machines : access-1, access-2 and nagios +  manager-1, manager-2 and manager-3
+3. start
+
 
 ### The manager-machines
 - The 3 manager-machines are managers in the docker-swarm
@@ -66,3 +68,10 @@ State: Peer in Cluster (Connected)
 root@uat-manager-1:~
 ```
 
+## Start the machines in order : the rest of the machines
+- start the rest of the machines
+- the 'uat-connect' is running our VPN.
+
+1. cloud-provider: web admin
+2. checkbox for the rest of the  machines 
+3. start

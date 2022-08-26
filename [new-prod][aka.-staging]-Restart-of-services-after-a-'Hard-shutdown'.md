@@ -3,7 +3,7 @@
 
 - contact with the support-unit at the cloud-provider
 - mindful of the mtu ; 1450 and not 1500 (2022-08-23)
-- here we are using 'nagios' to check certain flags (not installed 'portainer' yet)
+- here we are using 'nagios' as the tool to detect 'Errors'/'Warnings' (not installed 'portainer' yet)
 
 ## Pre-req:
 - Login to the web-admin interface 
@@ -23,7 +23,7 @@
 - 'GlusterFS' should be running
 
 
-### verify-1 
+### verify-1  - check the GlusterFS
 Log-in to Manager-1   
 
 ####  Check the GlusterFS
@@ -118,7 +118,7 @@ Inode Count          : 417333248
 Free Inodes          : 412149715         
 ```
 
-### Verify-2
+### verify-2 - check memory consumption and disks
 - check the memory-consumption on; manager-1, manager-2 and manager-3 
 - run `free -h`
 
@@ -143,7 +143,7 @@ verify the solution
 2. checkbox for the rest of the  machines 
 3. start
 
-### verify-all 
+### verify-all - check if all services are up and running
 This document specifies all services that should be up an running
 - /ansible/staging 
 

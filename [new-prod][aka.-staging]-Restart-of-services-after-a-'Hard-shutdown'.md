@@ -146,3 +146,11 @@ verify the solution
 ### Verify 
 - from manager-1
 - run `docker service ls' - check if all the services are there
+- run `docker service ps <service>` - 
+- run `docker stats` on chose machines
+
+Check the species-list and compare with the prod-environment
+- https://lists.biodiversitydata.se/ 
+
+This document shows all services that should be up an running
+- /ansible/staging 

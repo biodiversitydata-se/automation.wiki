@@ -21,7 +21,8 @@
 - 'GlusterFS' should be running
 
 
-### verify the startup, Log-in to Manager-1   
+### verify-1 
+Log-in to Manager-1   
 
 ####  Check the GlusterFS
 - info -> [Check the GlusterFS ](https://www.gluster.org/)
@@ -114,6 +115,14 @@ Total Disk Space     : 795.6GB
 Inode Count          : 417333248           
 Free Inodes          : 412149715         
 ```
+
+### Verify-2
+- check the memory-consumption on; manager-1, manager-2 and manager-3 
+- run `free -h`
+
+Start 
+Check the volumes on manager-2 and manager-3
+
 
 ## Start the rest of the machines
 - start the rest of the machines

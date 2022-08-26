@@ -21,17 +21,18 @@
 
 ### verify the startup
 
-#### On Manager-1  : Check the GlusterFS
+#### On Manager-1  : 
 
-####  GlusterFS
-- Troubleshoot GlusteFS after
-- become root (`sudo -i`) 
+####  Check the GlusterFS
+- info -> [Check the GlusterFS ](https://www.gluster.org/)
+- Troubleshoot GlusteFS
+- become root (`sudo -i`) - able to run the below commands
 
 Some 'gluster-commands'
 - `gluster peer help`
 
 
-- root@uat-manager-1:~# gluster volume status all
+- root@uat-manager-1:~# **gluster volume status all**
 
 ```
 root@uat-manager-1:~# gluster volume status all
@@ -50,7 +51,7 @@ Task Status of Volume docker
 There are no active volume tasks
 ```
 
-- root@uat-manager-1:~# gluster peer status 
+- root@uat-manager-1:~# **gluster peer status** 
 ```
 root@uat-manager-1:~# gluster peer status
 Number of Peers: 2

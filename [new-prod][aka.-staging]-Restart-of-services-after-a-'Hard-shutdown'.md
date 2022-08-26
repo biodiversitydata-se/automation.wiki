@@ -1,7 +1,9 @@
 # Restart of the services after a shutdown/'hard shutdown'
+2022-08-25
+
 - contact with the support-unit at the cloud-provider
 - mindful of the mtu ; 1450 and not 1500 (2022-08-23)
-
+- here we are using 'nagios' to check certain flags (not installed 'portainer' yet)
 
 ## Pre-req:
 - Login to the web-admin interface 
@@ -120,8 +122,17 @@ Free Inodes          : 412149715
 - check the memory-consumption on; manager-1, manager-2 and manager-3 
 - run `free -h`
 
-Start 
-Check the volumes on manager-2 and manager-3
+start 'nagios' check if there are problems 
+- spotted problems are that manager-2 and manager-3 have not mounted the `/docker`-volume
+
+solve the `/docker`-volume problem
+- log into manager-2 - check `cat /etc/fstab` - relies on manager-1 - run `sudo mount -a`
+- log into manager-3 - check `cat /etc/fstab` - relies on manager-1 - run `sudo mount -a`
+
+verify the solution
+- run `df -h` on manager-2 ('uat-manager-1:/docker -> /docker') 
+- run `df -h` on manager-2
+- check 'nagios' - takes a little bit of time
 
 
 ## Start the rest of the machines
@@ -133,3 +144,5 @@ Check the volumes on manager-2 and manager-3
 3. start
 
 ### Verify 
+- from manager-1
+- run `docker service ls' - check if all the services are there

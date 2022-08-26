@@ -68,6 +68,55 @@ State: Peer in Cluster (Connected)
 root@uat-manager-1:~
 ```
 
+to dig deeper, run : `gluster volume status all detail`
+
+```
+root@uat-manager-1:~# gluster volume status all detail
+Status of volume: docker
+------------------------------------------------------------------------------
+Brick                : Brick uat-manager-1:/export/docker/gluster
+TCP Port             : 50940               
+RDMA Port            : 0                   
+Online               : Y                   
+Pid                  : 1210                
+File System          : xfs                 
+Device               : /dev/mapper/vg_docker-tlv_docker
+Mount Options        : rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=1024,noquota
+Inode Size           : 512                 
+Disk Space Free      : 309.3GB             
+Total Disk Space     : 795.6GB             
+Inode Count          : 417333248           
+Free Inodes          : 412149714           
+------------------------------------------------------------------------------
+Brick                : Brick uat-manager-2:/export/docker/gluster
+TCP Port             : 57957               
+RDMA Port            : 0                   
+Online               : Y                   
+Pid                  : 1198                
+File System          : xfs                 
+Device               : /dev/mapper/vg_docker-tlv_docker
+Mount Options        : rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=1024,noquota
+Inode Size           : 512                 
+Disk Space Free      : 309.3GB             
+Total Disk Space     : 795.6GB             
+Inode Count          : 417333248           
+Free Inodes          : 412149714           
+------------------------------------------------------------------------------
+Brick                : Brick uat-manager-3:/export/docker/gluster
+TCP Port             : 55586               
+RDMA Port            : 0                   
+Online               : Y                   
+Pid                  : 1209                
+File System          : xfs                 
+Device               : /dev/mapper/vg_docker-tlv_docker
+Mount Options        : rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=1024,noquota
+Inode Size           : 512                 
+Disk Space Free      : 309.3GB             
+Total Disk Space     : 795.6GB             
+Inode Count          : 417333248           
+Free Inodes          : 412149715         
+```
+
 ## Start the machines in order : the rest of the machines
 - start the rest of the machines
 - the 'uat-connect' is running our VPN.

@@ -21,9 +21,7 @@
 - 'GlusterFS' should be running
 
 
-### verify the startup
-
-#### On Manager-1  : 
+### verify the startup, Log-in to Manager-1   
 
 ####  Check the GlusterFS
 - info -> [Check the GlusterFS ](https://www.gluster.org/)
@@ -124,3 +122,5 @@ Free Inodes          : 412149715
 1. cloud-provider: web admin
 2. checkbox for the rest of the  machines 
 3. start
+
+#### Step-1: Log-in to Manager-1  

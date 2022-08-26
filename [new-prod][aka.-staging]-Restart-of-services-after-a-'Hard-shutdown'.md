@@ -115,7 +115,7 @@ Inode Count          : 417333248
 Free Inodes          : 412149715         
 ```
 
-## Start the machines in order : the rest of the machines
+## Start the rest of the machines
 - start the rest of the machines
 - the 'uat-connect' is running our VPN.
 
@@ -123,4 +123,4 @@ Free Inodes          : 412149715
 2. checkbox for the rest of the  machines 
 3. start
 
-#### Step-1: Log-in to Manager-1  
+### Verify 

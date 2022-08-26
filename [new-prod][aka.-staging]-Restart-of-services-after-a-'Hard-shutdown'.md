@@ -7,7 +7,7 @@
 - Login to the web-admin interface 
 - Overview of instances, here you can see all your machines
 
-## Start the machines in order : first 6 machines (out of 18, see the web-admin page) 
+## Start the machines in order : first 6 machines (out of 18, see the web-admin) 
 - start with 6 machines:
 
 1. cloud-provider: web admin

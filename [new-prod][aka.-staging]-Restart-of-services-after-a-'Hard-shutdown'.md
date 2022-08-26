@@ -1,0 +1,64 @@
+# Restart of the services after a shutdown/'hard shutdown'
+- contact with the support-unit at the cloud-provider
+- mindful of the mtu ; 1450 and not 1500 (2022-08-23)
+
+
+## Pre-req:
+- Login to the web-admin interface 
+- Overview of instances, here you can see all your machines
+
+## Start the machines in order
+- start with 6 machines:
+
+1. checkbox for these 6 machines : access-1, access-2 and nagios +  manager-1, manager-2 and manager-3
+2. the 'uat-connect' is running our VPN.
+
+### The manager-machines
+- The 3 manager-machines are managers in the docker-swarm
+- docker-daemon should be running
+- 'GlusterFS' should be running
+
+####  GlusterFS
+- Troubleshoot GlusteFS after
+- become root (`sudo -i`) 
+
+Some 'gluster-commands'
+- `gluster peer help`
+
+
+- root@uat-manager-1:~# gluster volume status all
+
+```
+root@uat-manager-1:~# gluster volume status all
+Status of volume: docker
+Gluster process                             TCP Port  RDMA Port  Online  Pid
+------------------------------------------------------------------------------
+Brick uat-manager-1:/export/docker/gluster  50940     0          Y       1210 
+Brick uat-manager-2:/export/docker/gluster  57957     0          Y       1198 
+Brick uat-manager-3:/export/docker/gluster  55586     0          Y       1209 
+Self-heal Daemon on localhost               N/A       N/A        Y       1239 
+Self-heal Daemon on uat-manager-2           N/A       N/A        Y       1249 
+Self-heal Daemon on uat-manager-3           N/A       N/A        Y       1270 
+ 
+Task Status of Volume docker
+------------------------------------------------------------------------------
+There are no active volume tasks
+```
+
+- root@uat-manager-1:~# gluster peer status 
+```
+root@uat-manager-1:~# gluster peer status
+Number of Peers: 2
+
+Hostname: uat-manager-2
+Uuid: e5e077bb-a278-4533-8ed1-864bdd79a88e
+State: Peer in Cluster (Connected)
+
+Hostname: uat-manager-3
+Uuid: bedc25c2-12bf-452a-97fc-2d23f2c4bc68
+State: Peer in Cluster (Connected)
+root@uat-manager-1:~
+```
+
+### verify the startup
+

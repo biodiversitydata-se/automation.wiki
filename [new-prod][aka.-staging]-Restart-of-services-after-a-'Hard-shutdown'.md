@@ -7,7 +7,7 @@
 - Login to the web-admin interface 
 - Overview of instances, here you can see all your machines
 
-## Start the machines in order
+## Start the machines in order : first 6 machines
 - start with 6 machines:
 
 1. checkbox for these 6 machines : access-1, access-2 and nagios +  manager-1, manager-2 and manager-3

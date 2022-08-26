@@ -143,7 +143,11 @@ verify the solution
 2. checkbox for the rest of the  machines 
 3. start
 
-### Verify 
+### verify-all 
+This document specifies all services that should be up an running
+- /ansible/staging 
+
+**Check which services are actually running**
 - from manager-1
 - run `docker service ls' - check if all the services are there
 - run `docker service ps <service>` - 
@@ -152,5 +156,3 @@ verify the solution
 Check the species-list and compare with the prod-environment
 - https://lists.biodiversitydata.se/ 
 
-This document shows all services that should be up an running
-- /ansible/staging 

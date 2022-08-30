@@ -5,8 +5,7 @@
 
 # on the manager-node
 - start the biocache with `/docker/etc/biocachebackend/run_biocache.sh`
-- upload 3 'dr':s (where: on the manager-node
-- `biocache> load dr7,dr25,dr29`
+- upload the following 3 datasets - `biocache> load dr7,dr25,dr29`
 
 **Verify the upload**
 - on the cassandra-node,
@@ -14,7 +13,8 @@
 
 Command: `cqlsh -e "expand on; use occ; select rowkey from occ limit 2" `
 Response 
-```  Row 1
+```  
+@ Row 1
 --------+--------------------------------------
  rowkey | a3d639b0-98a1-45d8-a889-f56615881101
 
@@ -27,3 +27,9 @@ Response
 the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a889-f56615881101' 
 
 # On the C
+
+
+# Appendix; dr7, dr25 and dr29
+1. https://collections.biodiversitydata.se/public/showDataResource/dr7
+2. https://collections.biodiversitydata.se/public/showDataResource/dr25
+3. https://collections.biodiversitydata.se/public/showDataResource/dr29

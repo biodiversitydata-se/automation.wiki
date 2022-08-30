@@ -11,8 +11,8 @@
 - on the cassandra-node,
 - - log into the cassandra-container
 
-Command: `cqlsh -e "expand on; use occ; select rowkey from occ limit 2" `
-Response 
+**Command:** `cqlsh -e "expand on; use occ; select rowkey from occ limit 2" `
+
 ```  
 @ Row 1
 --------+--------------------------------------

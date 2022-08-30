@@ -34,6 +34,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 - workaround : need to create a file to store the uuid-id 
   - root@0c626cecb503:/tmp# `echo a3d639b0-98a1-45d8-a889-f56615881101 > uuid.txt` 
 - (2) sample: `biocache> sample -rf /tmp/uuid.txt`
+- (3) index: `biocache> index -rf /tmp/uuid.txt`
 
 
 

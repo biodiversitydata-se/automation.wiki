@@ -1,6 +1,6 @@
 # run on the manager-node
 
-## docker stack ls 
+## List 1: docker stack ls 
 Overview of the services 
 
 `docker stack ls`
@@ -39,7 +39,7 @@ example: Stop and Start the 'spatial'-service
 - **STOP:** /opt/sbdi/bin/stop_docker_app spatial
 - **START:** /opt/sbdi/bin/start_docker_app spatial
  
-## docker service ls
+## List 2: docker service ls
 Check what services are on.
 
 Should be 56

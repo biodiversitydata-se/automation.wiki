@@ -8,7 +8,7 @@ docker service ls | wc
      56     292    7471
 ```
 
-docker service ls
+All the services - `docker service ls`
 
 ```
 ID             NAME                                MODE         REPLICAS   IMAGE                                                 PORTS

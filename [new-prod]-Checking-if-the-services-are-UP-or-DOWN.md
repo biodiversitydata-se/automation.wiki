@@ -1,6 +1,34 @@
 # run on the manager-node
 
-## Swarm command : docker service ls
+## swarm command : docker stack ls 
+Overview of the services 
+
+`docker stack ls`
+```
+NAME              SERVICES   ORCHESTRATOR
+apiservice        2          Swarm
+authentication    7          Swarm
+biocache          3          Swarm
+biocachebackend   1          Swarm
+cassandra         4          Swarm
+collectory        2          Swarm
+dashboard         1          Swarm
+emailserver       1          Swarm
+httpproxy         1          Swarm
+imageservice      4          Swarm
+loggerservice     2          Swarm
+nameindex         1          Swarm
+portainer         2          Swarm
+regions           1          Swarm
+sds               1          Swarm
+solrcloud         7          Swarm
+spatial           4          Swarm
+species           3          Swarm
+specieslists      2          Swarm
+wordpress         6          Swarm
+
+```
+## swarm command : docker service ls
 
 Should be 56
 ``` 
@@ -69,7 +97,7 @@ qb15ucc89azh   wordpress_wordpress-main            replicated   1/1        wordp
 m4c6l9swjbnz   wordpress_wordpress-tools           replicated   1/1        wordpress:latest
 ```
 
-## Check logs: docker service logs -f  'service' 
+## Check the logs: docker service logs -f  'service' 
 - First: Look for  the service-name from `docker service ls` (column 'NAME')
 - docker service logs -f  'service'
 

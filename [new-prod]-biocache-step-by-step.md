@@ -3,6 +3,7 @@
 - Nodes: on the manager-node and on the cassandra-node (not on all 4 cassandra-nodes)
 
 # on the manager-node
+- start the biocache with `/docker/etc/biocachebackend/run_biocache.sh`
 - upload 3 'dr':s (where: on the manager-node
 - `biocache> load dr7,dr25,dr29`
 

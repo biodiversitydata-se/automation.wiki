@@ -1,6 +1,6 @@
-# Proof-of-concept 
+# Proof-of-concept, testing on a single record (uuid = 'a3d639b0-98a1-45d8-a889-f56615881101')
 - Date: 2022-08-30
-- Nodes: on the manager-node and on the cassandra-node (not on all 4 cassandra-nodes)
+- Nodes: the manager-1 and the cassandra-1  (not on all 4 cassandra-nodes)
 
 # on the manager-node
 - start the biocache with `/docker/etc/biocachebackend/run_biocache.sh`
@@ -23,6 +23,6 @@ Response
 
 ```
 
-the rowkey is the uuid
+the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a889-f56615881101' 
 
 # On the C

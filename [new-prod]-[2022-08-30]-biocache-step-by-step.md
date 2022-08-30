@@ -31,7 +31,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 
 *********
-# Proof-of-concept; Test with all the records
+# Proof-of-concept: Test with all the records (node)
 
 ## on the manager-node
 - biocache>load has already been executed
@@ -50,7 +50,27 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 
 
-# Appendix; dr7, dr25 and dr29
+# Appendix; the records - dr7, dr25 and dr29
 1. https://collections.biodiversitydata.se/public/showDataResource/dr7
 2. https://collections.biodiversitydata.se/public/showDataResource/dr25
 3. https://collections.biodiversitydata.se/public/showDataResource/dr29
+
+
+# Appendix: Cassandra 'cqlsh'-commands 
+- truncate everything 
+```
+cqlsh> truncate occ.occ;
+cqlsh> select count(*)  from occ.occ;
+
+qlsh> truncate occ.qid;
+cqlsh> truncat occ.dellog;
+cqlsh> truncate occ.dellog;
+cqlsh> truncate occ.outliers;
+cqlsh> truncate occ.occ_uuid;
+cqlsh> truncate occ.occ_duplicates;
+cqlsh> truncate occ.upload;
+cqlsh> truncate  occ.loc_new;
+cqlsh> truncate occ.taxon;
+cqlsh>
+cqlsh> truncate occ.queryassert
+```

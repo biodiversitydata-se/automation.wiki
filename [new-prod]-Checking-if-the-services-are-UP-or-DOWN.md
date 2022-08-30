@@ -39,7 +39,7 @@ example: Stop and Start the 'spatial'-service
 - **STOP:** /opt/sbdi/bin/stop_docker_app spatial
 - **START:** /opt/sbdi/bin/start_docker_app spatial
  
-## swarm command : docker service ls
+## docker service ls
 Check what services are on.
 
 Should be 56

@@ -32,6 +32,20 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 # Proof-of-concept; Test with all the records
 
+## on the manager-node
+- biocache>load has already been executed
+
+## On cassandra-1
+1. biocache> process-local-node
+2. biocache>- sample-local-node  
+5. biocache> index-local-node
+6. Perhaps:  biocache> update-attribution 
+
+
+### Step-2 : Previous errors when running 
+- breaks when processing the intersection, 
+- Verify -on the  manager-node -> `ls -ali /docker/var/volumes/spatial/data_spatialservice/intersect/batch`
+
 
 
 

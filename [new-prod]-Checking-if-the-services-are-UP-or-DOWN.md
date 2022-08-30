@@ -68,3 +68,10 @@ jwj4bw95vkb6   wordpress_wordpress-docs            replicated   1/1        wordp
 qb15ucc89azh   wordpress_wordpress-main            replicated   1/1        wordpress:latest                                      
 m4c6l9swjbnz   wordpress_wordpress-tools           replicated   1/1        wordpress:latest
 ```
+
+## Check logs: docker service logs -f  'service' 
+- First: fetch the service-name from `docker service ls`
+
+``` 
+docker service logs -f  spatial_spatialservice
+```

@@ -118,5 +118,16 @@ Example: checking the logs for the spatial_spatialservice
 docker service logs -f  spatial_spatialservice
 ```
 
+# which machine is a service running on ?
+- docker service ps 'service'
+
+
+docker service ps spatial_spatialservice
+
+```
+ID             NAME                       IMAGE                              NODE         DESIRED STATE   CURRENT STATE         ERROR     PORTS
+oi54002t9uw1   spatial_spatialservice.1   bioatlas/ala-spatialservice:v0.4   uat-solr-4   Running         Running 9 hours ago
+
+```
 
 

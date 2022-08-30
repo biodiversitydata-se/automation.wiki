@@ -32,8 +32,8 @@ wordpress         6          Swarm
 ## Stop and Start Services
 - find the service with `docker stack ls` 
 - use the following script
-- **STOP:** /opt/sbdi/bin/stop_docker_app 'services'
-- **START:** /opt/sbdi/bin/start_docker_app 'services'
+- **STOP:** /opt/sbdi/bin/stop_docker_app 'service'
+- **START:** /opt/sbdi/bin/start_docker_app 'service'
 
 example: Stop and Start the 'spatial'-service
 - **STOP:** /opt/sbdi/bin/stop_docker_app spatial

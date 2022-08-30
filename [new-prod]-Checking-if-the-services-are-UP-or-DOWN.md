@@ -1,6 +1,13 @@
 # run on the manager-node
 
 ## Swarm command : docker service ls
+
+Should be 56
+``` 
+docker service ls | wc
+     56     292    7471
+```
+
 docker service ls
 
 ```

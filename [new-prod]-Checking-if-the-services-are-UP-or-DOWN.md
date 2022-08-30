@@ -29,6 +29,7 @@ wordpress         6          Swarm
 
 ```
 ## swarm command : docker service ls
+Check what services are on.
 
 Should be 56
 ``` 

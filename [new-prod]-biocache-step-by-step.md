@@ -30,6 +30,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 - start the biocache with `/docker_local/etc/biocachebackend/run_biocache_local.sh`
 
 
+*********
 # Proof-of-concept; Test with all the records
 
 ## on the manager-node

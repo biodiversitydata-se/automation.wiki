@@ -118,7 +118,7 @@ Example: checking the logs for the spatial_spatialservice
 docker service logs -f  spatial_spatialservice
 ```
 
-# which machine is a service running on ?
+# which machine is a service on ?
 - docker service ps 'service'
 
 

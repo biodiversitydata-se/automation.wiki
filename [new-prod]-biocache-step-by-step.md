@@ -3,13 +3,13 @@
 - Nodes: the manager-1 and the cassandra-1  (not on all 4 cassandra-nodes)
 - Test:  on a single record where the uuid is  'a3d639b0-98a1-45d8-a889-f56615881101'
 
-# on the manager-node
+## on the manager-node
 - start the biocache with `/docker/etc/biocachebackend/run_biocache.sh`
 - upload the following 3 datasets - `biocache> load dr7,dr25,dr29`
 
 **Verify the upload**
 - on the cassandra-node,
-- log into the cassandra-container (`docker exec -it container-name bash`
+- log into the cassandra-container (`docker exec -it container-name bash`)
 
 **Command:** `cqlsh -e "expand on; use occ; select rowkey from occ limit 2" `
 
@@ -26,7 +26,13 @@
 
 the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a889-f56615881101' 
 
-# On the C
+## On cassandra-1
+- start the biocache with `/docker_local/etc/biocachebackend/run_biocache_local.sh`
+
+
+# Proof-of-concept; Test with all the records
+
+
 
 
 # Appendix; dr7, dr25 and dr29

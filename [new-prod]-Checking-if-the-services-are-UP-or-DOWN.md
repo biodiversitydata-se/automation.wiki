@@ -1,6 +1,6 @@
 # run on the manager-node
 
-## swarm command : docker stack ls 
+## docker stack ls 
 Overview of the services 
 
 `docker stack ls`

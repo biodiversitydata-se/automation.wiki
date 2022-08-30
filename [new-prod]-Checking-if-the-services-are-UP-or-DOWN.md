@@ -122,7 +122,7 @@ docker service logs -f  spatial_spatialservice
 - docker service ps 'service'
 
 
-docker service ps spatial_spatialservice
+docker service ps spatial_spatialservice -> 'NODE' -> uat-solr-4
 
 ```
 ID             NAME                       IMAGE                              NODE         DESIRED STATE   CURRENT STATE         ERROR     PORTS

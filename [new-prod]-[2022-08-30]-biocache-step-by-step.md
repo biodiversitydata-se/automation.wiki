@@ -5,7 +5,8 @@
 
 ## on the manager-node
 - start the biocache with `/docker/etc/biocachebackend/run_biocache.sh`
-- upload the following 3 datasets - `biocache> load dr7,dr25,dr29`
+- upload the following 3 datasets
+- `biocache> load dr7,dr25,dr29`
 
 **Verify the upload**
 - on the cassandra-node,

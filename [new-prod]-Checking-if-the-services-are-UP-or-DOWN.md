@@ -131,3 +131,6 @@ oi54002t9uw1   spatial_spatialservice.1   bioatlas/ala-spatialservice:v0.4   uat
 ```
 
 
+# log into a container from the manager
+- /opt/sbdi/bin/service_exec -it 'service' bash
+- /opt/sbdi/bin/service_exec -it spatial_spatialservice bash

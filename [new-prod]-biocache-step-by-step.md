@@ -9,7 +9,7 @@
 
 **Verify the upload**
 - on the cassandra-node,
-- - log into the cassandra-container
+- log into the cassandra-container (`docker exec -it container-name bash`
 
 **Command:** `cqlsh -e "expand on; use occ; select rowkey from occ limit 2" `
 

@@ -28,6 +28,17 @@ specieslists      2          Swarm
 wordpress         6          Swarm
 
 ```
+
+## Stop and Start Services
+- find the service with `docker stack ls` 
+- use the following script
+- **STOP:** /opt/sbdi/bin/stop_docker_app 'services'
+- **START:** /opt/sbdi/bin/start_docker_app 'services'
+
+example: Stop and Start the 'spatial'-service
+- **STOP:** /opt/sbdi/bin/stop_docker_app spatial
+- **START:** /opt/sbdi/bin/start_docker_app spatial
+ 
 ## swarm command : docker service ls
 Check what services are on.
 
@@ -106,3 +117,6 @@ Example: checking the logs for the spatial_spatialservice
 ``` 
 docker service logs -f  spatial_spatialservice
 ```
+
+
+

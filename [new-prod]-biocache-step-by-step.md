@@ -1,4 +1,4 @@
-# Proof-of-concept, 
+# Proof-of-concept: Test with 1 record
 - Date: 2022-08-30
 - Nodes: the manager-1 and the cassandra-1  (not on all 4 cassandra-nodes)
 - Test:  on a single record where the uuid is  'a3d639b0-98a1-45d8-a889-f56615881101'

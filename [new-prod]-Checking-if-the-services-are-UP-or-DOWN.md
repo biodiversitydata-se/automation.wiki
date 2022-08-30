@@ -70,8 +70,10 @@ m4c6l9swjbnz   wordpress_wordpress-tools           replicated   1/1        wordp
 ```
 
 ## Check logs: docker service logs -f  'service' 
-- First: fetch the service-name from `docker service ls`
+- First: Look for  the service-name from `docker service ls` (column 'NAME')
+- docker service logs -f  'service'
 
+Example: checking the logs for the spatial_spatialservice 
 ``` 
 docker service logs -f  spatial_spatialservice
 ```

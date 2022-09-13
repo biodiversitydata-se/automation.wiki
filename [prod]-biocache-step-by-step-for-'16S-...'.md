@@ -20,3 +20,14 @@ Testing, an updated verson
 - -> https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-management#in-case-of-a-small-dataresource---50-000-records 
 - which is `ingest –dr <dataresource_id>` = `ingest -dr dr632`
 
+
+## End-state
+- fill in the 'Number of records' 
+
+**The dr-view**
+- https://collections.biodiversitydata.se/public/showDataResource/dr632
+- Number of records: 
+
+**The dr-view**
+- https://collections.biodiversitydata.se/public/show/co125
+- Number of records:

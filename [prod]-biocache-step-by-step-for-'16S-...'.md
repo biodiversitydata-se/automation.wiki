@@ -1,14 +1,14 @@
 # 16S (dr 632)  
 Testing, an updated verson 
 
-## Start-state
-Denna vy
-- 11'387 records
+## Beginning-state
+**The dr-view**
 - https://collections.biodiversitydata.se/public/showDataResource/dr632
+- Number of records: 11'387 
 
-Denna vy
-- 0/zero records
+**The dr-view**
 - https://collections.biodiversitydata.se/public/show/co125
+- Number of records: 0/zero
 
 
 ## Ma.Pr uploaded new data 2022-09-16

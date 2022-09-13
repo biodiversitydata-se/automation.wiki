@@ -59,7 +59,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 # Appendix
 
-## Appendix; the records - dr7, dr25 and dr29
+## Appendix; Verify the records - dr7, dr25 and dr29
 1. https://collections.biodiversitydata.se/public/showDataResource/dr7
 2. https://collections.biodiversitydata.se/public/showDataResource/dr25
 3. https://collections.biodiversitydata.se/public/showDataResource/dr29
@@ -67,11 +67,12 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 ## Appendix: Cassandra 'cqlsh'-commands 
 - truncate everything 
+
 ```
 cqlsh> truncate occ.occ;
 cqlsh> select count(*)  from occ.occ;
 
-qlsh> truncate occ.qid;
+cqlsh> truncate occ.qid;
 cqlsh> truncat occ.dellog;
 cqlsh> truncate occ.dellog;
 cqlsh> truncate occ.outliers;

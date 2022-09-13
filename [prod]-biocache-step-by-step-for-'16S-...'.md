@@ -17,6 +17,8 @@ Testing, an updated verson
 
 # Biocache
 ## (1) Steps-in-biocache
+Test ingest
+
 - Test this approach
 - -> https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-management#in-case-of-a-small-dataresource---50-000-records 
 - which is `ingest –dr <dataresource_id>` = `ingest -dr dr632`
@@ -32,3 +34,22 @@ Testing, an updated verson
 **The dr-view**
 - https://collections.biodiversitydata.se/public/show/co125
 - Number of records: 0/zero
+
+## (2) Steps-in-biocache
+- test (A) delete and (b) ingest
+
+- Test this approach
+- -> https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-management#in-case-of-a-small-dataresource---50-000-records 
+- which is `ingest –dr <dataresource_id>` = `ingest -dr dr632`
+
+
+## End-state
+- fill in the 'Number of records' 
+
+**The dr-view**
+- https://collections.biodiversitydata.se/public/showDataResource/dr632
+- Number of records:
+
+**The dr-view**
+- https://collections.biodiversitydata.se/public/show/co125
+- Number of records:

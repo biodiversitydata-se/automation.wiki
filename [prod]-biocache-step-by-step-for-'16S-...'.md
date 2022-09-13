@@ -15,7 +15,8 @@ Testing, an updated verson
 - version 1.7 , see 'Change summary'
 - https://www.gbif.se/ipt/resource?r=sbdi-asv-3 
 
-## Steps-in-biocache
+# Biocache
+## (1) Steps-in-biocache
 - Test this approach
 - -> https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-management#in-case-of-a-small-dataresource---50-000-records 
 - which is `ingest –dr <dataresource_id>` = `ingest -dr dr632`
@@ -26,8 +27,8 @@ Testing, an updated verson
 
 **The dr-view**
 - https://collections.biodiversitydata.se/public/showDataResource/dr632
-- Number of records: 
+- Number of records: 11'387 
 
 **The dr-view**
 - https://collections.biodiversitydata.se/public/show/co125
-- Number of records:
+- Number of records: 0/zero

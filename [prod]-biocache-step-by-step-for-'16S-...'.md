@@ -1,5 +1,5 @@
 # 16S (dr 632)  
-Testing, an updated verson 
+Testing, an updated version of this dataset
 
 ## Beginning-state
 **The dr-view**
@@ -60,3 +60,8 @@ Test ingest
 **The dr-view**
 - https://collections.biodiversitydata.se/public/show/co125
 - Number of records:
+
+
+
+# Verification
+- verify by (KTH-2013-Baltic-16S)  https://collections.biodiversitydata.se/ws/lookup/inst/KTH/coll/KTH-2013-Baltic-16S 

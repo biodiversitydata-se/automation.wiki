@@ -1,6 +1,13 @@
 # docker service list
 [2022-09-13] 
 
+## number of containers
+```
+ubuntu@bas-main:~$ docker service list | wc
+     40     201    4805
+``` 
+
+## All the services
 ``` 
 ubuntu@bas-main:~$ docker service list
 ID             NAME                      MODE         REPLICAS   IMAGE                                                 PORTS
@@ -43,7 +50,5 @@ j4xtdhkpme90   beta_specieslists         replicated   1/1        bioatlas/ala-sp
 x2d1vjg13zqo   beta_zookeeper1           replicated   1/1        zookeeper:3.4.14                                      
 2pfm92jyvnp3   beta_zookeeper2           replicated   1/1        zookeeper:3.4.14                                      
 ynq9tpfs5938   mirroreum_mirroreum       replicated   1/1        ghcr.io/biodiversitydata-se/mirroreum:1.0.2           
-ubuntu@bas-main:~$ docker service list | wc
-     40     201    4805
- 
+
 ```

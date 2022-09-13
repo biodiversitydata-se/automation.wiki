@@ -1,6 +1,6 @@
 # Proof-of-concept: Test with 1 record
-- Date: 2022-08-30
-- Nodes: the manager-1 and the cassandra-1  (not on all 4 cassandra-nodes)
+- Date: 2022-08-30, in our 'staging' environment
+- Using only  (1) the manager-1 (biocache>load) and (2) the cassandra-1  (biocache-commands) 
 - Test:  on a single record where the uuid is  'a3d639b0-98a1-45d8-a889-f56615881101'
 
 ## on the manager-node
@@ -8,7 +8,7 @@
 - upload the following 3 datasets
 - (1) Load: `biocache> load dr7,dr25,dr29`
 
-**Verify the upload**
+**Verify the biocache load-command**
 - on the cassandra-node,
 - log into the cassandra-container (`docker exec -it container-name bash`)
 

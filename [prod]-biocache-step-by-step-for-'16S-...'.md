@@ -42,8 +42,11 @@ Test ingest
 - -> https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-management#in-case-of-a-small-dataresource---50-000-records 
 - which is `ingest –dr <dataresource_id>` = `ingest -dr dr632`
 
-1. `delete-records -dr dr632`
-2. `ingest -dr dr632` 
+1. `delete-records -dr dr632` -> status = NOT-OK
+2. `load dr632`               -> status = OK
+3. `process -dr dr632`        -> status = OK 
+4. `sample -dr dr632`         -> status = OK 
+5. `index  -dr dr632`         -> status = NOT OK
 
 
 ## End-state

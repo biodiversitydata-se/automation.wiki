@@ -58,6 +58,8 @@ ynq9tpfs5938   mirroreum_mirroreum       replicated   1/1        ghcr.io/biodive
 ```
 
 ### Which service is running on which machine ?
+
+#### check 'beta_collectory'
 for instance, on which machine is the 'beta_collectory' running ?
 - `docker service ps beta_collectory` -> right now on 'cassandra-3'
 
@@ -69,3 +71,6 @@ vgf5rb0mwb1f   beta_collectory.1       bioatlas/ala-collectory:v1.0   cassandra-
 9wyd9wk2ezww    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-3   Shutdown        Shutdown 3 months ago             
 130mj05w95c4    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-2   Shutdown        Shutdown 3 months ago    
 ```
+
+#### check 'beta_mysqldb'
+- `docker service ps beta_mysqldb`

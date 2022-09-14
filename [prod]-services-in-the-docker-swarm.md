@@ -1,3 +1,8 @@
+# A single docker-compose-yml-file has all the services
+- bas-main
+- located here, all services, /home/ubuntu/repos/ala-docker/docker-compose.yml
+
+
 # docker service list
 [2022-09-13] 
 

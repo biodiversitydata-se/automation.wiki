@@ -74,3 +74,10 @@ vgf5rb0mwb1f   beta_collectory.1       bioatlas/ala-collectory:v1.0   cassandra-
 
 #### check 'beta_mysqldb'
 - `docker service ps beta_mysqldb`
+
+```
+ID             NAME                 IMAGE       NODE          DESIRED STATE   CURRENT STATE           ERROR     PORTS
+5oeymsulc6wj   beta_mysqldb.1       mysql:5.7   solr-2        Running         Running 3 months ago              
+18n6kf12q20q    \_ beta_mysqldb.1   mysql:5.7   cassandra-2   Shutdown        Shutdown 3 months ago             
+li3o5hlbr18j    \_ beta_mysqldb.1   mysql:5.7   cassandra-2   Shutdown        Shutdown 3 months ago  
+```

@@ -1,7 +1,7 @@
 # docker service list
 [2022-09-13] 
 
-## number of containers
+## number of containers = 40
 ```
 ubuntu@bas-main:~$ docker service list | wc
      40     201    4805
@@ -50,5 +50,17 @@ j4xtdhkpme90   beta_specieslists         replicated   1/1        bioatlas/ala-sp
 x2d1vjg13zqo   beta_zookeeper1           replicated   1/1        zookeeper:3.4.14                                      
 2pfm92jyvnp3   beta_zookeeper2           replicated   1/1        zookeeper:3.4.14                                      
 ynq9tpfs5938   mirroreum_mirroreum       replicated   1/1        ghcr.io/biodiversitydata-se/mirroreum:1.0.2           
+```
 
+### Which service is running on which machine ?
+for instance, on which machine is the 'beta_collectory' running ?
+- `docker service ps beta_collectory` -> right now on 'cassandra-3'
+
+```
+ID             NAME                    IMAGE                          NODE          DESIRED STATE   CURRENT STATE           ERROR     PORTS
+vgf5rb0mwb1f   beta_collectory.1       bioatlas/ala-collectory:v1.0   cassandra-3   Running         Running 2 months ago              
+14pfadyfbzba    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-4   Shutdown        Shutdown 2 months ago             
+1q91yt1v9doj    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-2   Shutdown        Shutdown 2 months ago             
+9wyd9wk2ezww    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-3   Shutdown        Shutdown 3 months ago             
+130mj05w95c4    \_ beta_collectory.1   bioatlas/ala-collectory:v1.0   cassandra-2   Shutdown        Shutdown 3 months ago    
 ```

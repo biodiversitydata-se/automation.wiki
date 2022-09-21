@@ -35,7 +35,7 @@ https://records.biodiversitydata.se/occurrences/search?taxa=alces+alces
 
 
 ### Problem - Solr seems to be down
-- [old-prod], log into bas-main, user = ubuntu
+- [prod], log into bas-main, change to user = ubuntu
 
 We identify Solr containers with: `docker service ls | grep solrcloud`
 
@@ -45,16 +45,15 @@ xfe4rcdynijc   beta_solr1                replicated   1/1        bioatlas/ala-so
 oi45lj5g9p1t   beta_solr2                replicated   1/1        bioatlas/ala-solrcloud:v0.1                           
 0ezqo9t4diq5   beta_solr3                replicated   1/1        bioatlas/ala-solrcloud:v0.1                           
 z745ywqiepyj   beta_solr4                replicated   1/1        bioatlas/ala-solrcloud:v0.1
-
 ```
 
 #### Indicators
 
 - Not much memory is used on the hosts where the Solr containers are running
-- (The opposite could probably also be true.)
+- (The opposite could _probably_ also be true.)
 
 
-Like:
+##### Log into 'solr-1' and 'solr-2'
 
 ```
 ubuntu@solr-1:~$ free -h
@@ -71,6 +70,8 @@ Swap:          23Gi       4.7Gi        19Gi
 ```
 
 (We expect solr-1 node to have more memory allocated to Solr container)
+
+##### log into bas-main
 
 - A number of restarts detected
 

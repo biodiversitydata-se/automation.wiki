@@ -1,6 +1,14 @@
 # Solr
 - https://solr.apache.org/ 
 
+# Repo for the compose-file
+- https://github.com/bioatlas/ala-docker/blob/master/swarm-solr-cloud.yml 
+
+## Solr on 2 nodes 
+- 4 Solr-instances running on 2 nodes [Constraints: solr-1, solr-2]
+- 2 zookeeper-instances running on 2 nodes [Constraints: solr-1, solr-2]
+
+
 # History of errors
 Previously reported by ma.pr that Solr was down.
 

@@ -135,3 +135,6 @@ glqm5b9r7787    \_ beta_solr3.1   bioatlas/ala-solrcloud:v0.1   solr-1    Shutdo
 # Room for improvement:
 
 - Find out how to check operation of the Solr nodes directly.
+
+# Using the Solr admin interface
+check - https://stackoverflow.com/questions/39674417/docker-connect-to-container-without-exposing-ports 

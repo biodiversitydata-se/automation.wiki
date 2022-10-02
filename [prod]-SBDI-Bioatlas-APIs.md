@@ -1,3 +1,5 @@
+# The service is running in a 'docker swarm'
+
 # Our API:s , Documentation about
 - https://biodiversitydata.se/explore-analyze/use-your-own-tools/our-apis/ 
 
@@ -43,6 +45,17 @@ lvmjfrtm7o65   beta_apiservice           replicated   1/1        bioatlas/ala-ap
 l2esa940gnbv   beta_mysqldbapi           replicated   1/1        mysql:5.7
 ```
 
+### troubleshoot
+- `docker service ps beta_apiservice`
+- `docker service ps beta_mysqldbapi`
+
+the beta_apiservice 
+``` 
+ubuntu@bas-main:~/repos/ala-docker$ docker service ps beta_apiservice 
+ID             NAME                    IMAGE                   NODE          DESIRED STATE   CURRENT STATE         ERROR                         PORTS
+l1vjyxw3xa7o   beta_apiservice.1       bioatlas/ala-api:v1.0   cassandra-4   Running         Running 13 days ago                                 
+6qnbqz5ja6ae    \_ beta_apiservice.1   bioatlas/ala-api:v1.0   cassandra-1   Shutdown        Failed 13 days ago    "task: non-zero exit (255) 
+```
 
 # logs
 - for the apiservice -> docker service logs -f beta_apiservice 

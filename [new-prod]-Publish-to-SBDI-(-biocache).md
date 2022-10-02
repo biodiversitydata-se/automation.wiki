@@ -68,8 +68,20 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 2. 'Error -> `SolrException: Could not find a healthy node to handle the request., retry? 5`
 
 Fix the error: stop and start 'solrcloud'
-1. docker stack ls -> 'solrcloud'
-3. Stop the 'solrcloud' - `/opt/sbdi/bin/stop_docker_app solrcloud`
+
+- after the restart of the solrcloud
+4. Second-time:biocache>  `delete-records -dr dr632` 
+5. 'Error'
+
+# Questions:
+- [2022-10-02] why is only 16S visible (and not 18S ?)
+
+
+# Appendix: troubleshooting biocache
+- https://confluence.csiro.au/display/CIU/Process+overview+and+issues 
+
+1. docker stack ls -> 'solrcloud' (name of the service) 
+2. Stop the 'solrcloud' - `/opt/sbdi/bin/stop_docker_app solrcloud`
 ```
 @uat-manager-1:~$ /opt/sbdi/bin/stop_docker_app solrcloud
 uat-manager-1::stop_docker_app: INFO - Removing docker swarm stack solrcloud
@@ -94,17 +106,7 @@ Creating service solrcloud_solr3
 Creating service solrcloud_solr4
 uat-manager-1::start_docker_app: INFO - Deployed docker application (i.e. swarm stack): solrcloud - OK
 ```
-
-- after the restart of the solrcloud
-4. Second-time:biocache>  `delete-records -dr dr632` 
-5. 'Error'
-
-# Questions:
-- [2022-10-02] why is only 16S visible (and not 18S ?)
-
-
-# Appendix: troubleshooting biocache
-- https://confluence.csiro.au/display/CIU/Process+overview+and+issues 
+ 
 
 # Appendix
 

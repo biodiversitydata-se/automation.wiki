@@ -92,6 +92,15 @@ beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    |
  
 ``` 
 
+## log after a successful restart
+```
+bapi-config.groovy]
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.160 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/usr/local/tomcat/webapps/ROOT.war] has finished in [18,527] ms
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.168 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.186 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["ajp-nio-8009"]
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.194 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 18620 ms
+```
+
 # Restarting the service and verify 
 
 ##  restart

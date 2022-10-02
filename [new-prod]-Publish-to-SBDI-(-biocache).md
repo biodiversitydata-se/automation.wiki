@@ -64,7 +64,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 - 16S data from: Diversity of Pico
 - https://collections.biodiversitydata.se/ws/dataResource/dr632 | dr632
 
-1. first time: `delete-records -dr dr632` 
+1. first time:biocache  `delete-records -dr dr632` 
 2. 'Error -> `SolrException: Could not find a healthy node to handle the request., retry? 5`
 
 Fix the error: stop and start 'solrcloud'
@@ -94,6 +94,10 @@ Creating service solrcloud_solr3
 Creating service solrcloud_solr4
 uat-manager-1::start_docker_app: INFO - Deployed docker application (i.e. swarm stack): solrcloud - OK
 ```
+
+- after the restart of the solrcloud
+4. Second-time:biocache>  `delete-records -dr dr632` 
+5. 'Error'
 
 # Questions:
 - [2022-10-02] why is only 16S visible (and not 18S ?)

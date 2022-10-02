@@ -32,7 +32,7 @@ Doe,John,john.doe@example.org
 
 if (!file.exists("accounts/credentials.csv")) {
   students <- readLines("accounts/researchers.csv")
-  # students <- c(students, "MARKUS,SKYTTNER,markus.skyttner@nrm.se")
+  # students <- c(students, "Firstname,Lastname,Firstname.Lastname@nrm.se")
   users <- read.csv(stringsAsFactors = FALSE, file = textConnection(open = "r", 
     object = gsub("\\s+", "", students, fixed = TRUE)))
   login <- paste0(gsub("\\s+", "",users$Firstnames), ".", gsub("\\s+", "",users$Lastnames))  
@@ -100,7 +100,7 @@ if (file.exists("accounts/cred-test.csv")) {
 ```
 #!/usr/bin/Rscript
 library(mailR)
-setwd('/home/manash/projects/r-projects')
+setwd('/home/<user>/projects/r-projects')
  
 sendmail <- function(email, htmlbody){
   send.mail(from = "noreply@biodiversitydata.se",

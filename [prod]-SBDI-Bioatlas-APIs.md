@@ -134,3 +134,9 @@ l1vjyxw3xa7o    \_ beta_apiservice.1   bioatlas/ala-api:v1.0   cassandra-4   Shu
 
 
 ``` 
+
+
+# successful output
+- https://api.biodiversitydata.se
+
+![image](https://user-images.githubusercontent.com/3329613/193461222-72f410c7-e02b-419e-9b56-3f35c65db193.png)

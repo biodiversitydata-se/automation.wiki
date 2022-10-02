@@ -3,6 +3,8 @@
 - has its own compose.yml-file (https://github.com/biodiversitydata-se/mirroreum/blob/main/swarm-docker-compose.yml)
 - bas-main :  /home/ubuntu/repos/mirroreum 
 
+# Administration of users
+- is done via the https://mirroreum.biodiversitydata.se/ 
 
 # How to create a Mirroreum account
 - You have to login to the gui

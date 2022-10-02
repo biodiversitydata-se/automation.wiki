@@ -67,6 +67,22 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 1. first time: `delete-records -dr dr632` 
 2. 'Error -> `SolrException: Could not find a healthy node to handle the request., retry? 5`
 
+Fix the erro:
+1. docker stack ls -> 'solrcloud'
+3. Stop the 'solrcloud' - `/opt/sbdi/bin/stop_docker_app solrcloud`
+```
+ngimar@uat-manager-1:~$ /opt/sbdi/bin/stop_docker_app solrcloud
+uat-manager-1::stop_docker_app: INFO - Removing docker swarm stack solrcloud
+Removing service solrcloud_solr1
+Removing service solrcloud_solr2
+Removing service solrcloud_solr3
+Removing service solrcloud_solr4
+Removing service solrcloud_zookeeper1
+Removing service solrcloud_zookeeper2
+Removing service solrcloud_zookeeper3
+uat-manager-1::stop_docker_app: INFO - Removed docker swarm stack solrcloud - OK
+```
+
 
 
 # Appendix

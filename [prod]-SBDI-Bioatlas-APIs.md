@@ -44,3 +44,26 @@ l2esa940gnbv   beta_mysqldbapi           replicated   1/1        mysql:5.7
 ```
 
 
+# logs
+- for the apiservice -> docker service logs -f beta_apiservice 
+- for the api-db -> docker service logs -f beta_mysqldbapi 
+
+
+## Error log
+```   
+eta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 16-Sep-2022 12:02:36.493 INFO [http-nio-8080-exec-107] org.apache.coyote.http11.Http11Processor.service Error parsing HTTP request header
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    |  Note: further occurrences of HTTP header parsing errors will be logged at DEBUG level.
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    |  java.lang.IllegalArgumentException: Invalid character found in the request target. The valid characters are defined in RFC 7230 and RFC 3986
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:490)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:684)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:66)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:808)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1498)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at java.lang.Thread.run(Thread.java:748)
+beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 
+ 
+``` 

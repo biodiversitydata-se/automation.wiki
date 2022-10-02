@@ -33,3 +33,14 @@
     networks:
       - basne 
 ```
+
+
+## Check the health of the api-service
+
+```
+ubuntu@bas-main:~/repos/ala-docker$ docker service ls | grep api
+lvmjfrtm7o65   beta_apiservice           replicated   1/1        bioatlas/ala-api:v1.0                                 
+l2esa940gnbv   beta_mysqldbapi           replicated   1/1        mysql:5.7
+```
+
+

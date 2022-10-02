@@ -1,4 +1,6 @@
 # The service is running in a 'docker swarm'
+- if the following URL `https://api.biodiversitydata.se` is not answering 
+- restart the service with `docker service update --force beta_apiservice`
 
 # Our API:s , Documentation about
 - https://biodiversitydata.se/explore-analyze/use-your-own-tools/our-apis/ 
@@ -88,4 +90,38 @@ beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at org.apache.tomcat.util.threa
 beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 	at java.lang.Thread.run(Thread.java:748)
 beta_apiservice.1.6qnbqz5ja6ae@cassandra-1    | 
  
+``` 
+
+# Restarting the service and verify 
+
+##  restart
+- docker service update --force beta_apiservice 
+
+
+## Verify
+
+### log
+- docker service logs -f beta_apiservice 
+```
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.160 INFO [localhost-startStop-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/usr/local/tomcat/webapps/ROOT.war] has finished in [18,527] ms
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.168 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.186 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["ajp-nio-8009"]
+beta_apiservice.1.lmllw26orkj0@cassandra-1    | 02-Oct-2022 16:56:55.194 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in 18620 ms
+
+``` 
+### webpage 
+- https://api.biodiversitydata.se/ 
+
+### with `docker service ps`
+
+`docker service ps beta_apiservice`
+output 
+
+```  
+ID             NAME                    IMAGE                   NODE          DESIRED STATE   CURRENT STATE                 ERROR                         PORTS
+lmllw26orkj0   beta_apiservice.1       bioatlas/ala-api:v1.0   cassandra-1   Running         Running about a minute ago                                  
+l1vjyxw3xa7o    \_ beta_apiservice.1   bioatlas/ala-api:v1.0   cassandra-4   Shutdown        Shutdown about a minute ago                                 
+6qnbqz5ja6ae    \_ beta_apiservice.1   bioatlas/ala-api:v1.0   cassandra-1   Shutdown        Failed 13 days ago            "task: non-zero exit (255)" 
+
+
 ``` 

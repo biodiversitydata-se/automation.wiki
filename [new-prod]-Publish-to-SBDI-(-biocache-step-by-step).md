@@ -1,10 +1,12 @@
 # Proof-of-concept: Test with 1 record
-- Date: 2022-08-30, in our 'staging' environment
+- Date: 2022-08-30
 - Using only  (1) the manager-1 (biocache>load) and (2) the cassandra-1  (biocache-commands) 
 - Test:  on a single record where the uuid is  'a3d639b0-98a1-45d8-a889-f56615881101'
 
 ## on the manager-node
-- start  biocache in the container with: `/docker/etc/biocachebackend/run_biocache.sh`
+- start  biocache in the container with: 
+  - `/docker/etc/biocachebackend/run_biocache.sh`
+  - `root@b8ba52077087:/# biocache`
 - upload the following 3 datasets
 - (1) Load: `biocache> load dr7,dr25,dr29`
 
@@ -46,7 +48,7 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 
 ## On cassandra-1
 1. biocache> process-local-node
-2. biocache>- sample-local-node  
+2. biocache> sample-local-node  
 5. biocache> index-local-node
 6. Perhaps:  biocache> update-attribution 
 

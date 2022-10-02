@@ -49,12 +49,21 @@ l2esa940gnbv   beta_mysqldbapi           replicated   1/1        mysql:5.7
 - `docker service ps beta_apiservice`
 - `docker service ps beta_mysqldbapi`
 
-the beta_apiservice 
+**the beta_apiservice*** 
 ``` 
 ubuntu@bas-main:~/repos/ala-docker$ docker service ps beta_apiservice 
 ID             NAME                    IMAGE                   NODE          DESIRED STATE   CURRENT STATE         ERROR                         PORTS
 l1vjyxw3xa7o   beta_apiservice.1       bioatlas/ala-api:v1.0   cassandra-4   Running         Running 13 days ago                                 
 6qnbqz5ja6ae    \_ beta_apiservice.1   bioatlas/ala-api:v1.0   cassandra-1   Shutdown        Failed 13 days ago    "task: non-zero exit (255) 
+```
+
+**the beta_mysqldbapi**
+```  
+ubuntu@bas-main:~/repos/ala-docker$ docker service ps beta_mysqldbapi 
+ID             NAME                    IMAGE       NODE          DESIRED STATE   CURRENT STATE           ERROR                         PORTS
+5eg4z0vzioqr   beta_mysqldbapi.1       mysql:5.7   cassandra-4   Running         Running 13 days ago                                   
+4q9jnxl2nnec    \_ beta_mysqldbapi.1   mysql:5.7   cassandra-3   Shutdown        Failed 13 days ago      "task: non-zero exit (255)"   
+7yb8itxh7gt8    \_ beta_mysqldbapi.1   mysql:5.7   cassandra-3   Shutdown        Shutdown 3 months ago   
 ```
 
 # logs

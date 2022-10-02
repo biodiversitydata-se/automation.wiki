@@ -57,6 +57,16 @@ the rowkey is the uuid. In this example  we use the uuid = 'a3d639b0-98a1-45d8-a
 - breaks when processing the intersection, 
 - Verify -on the  manager-node -> `ls -ali /docker/var/volumes/spatial/data_spatialservice/intersect/batch`
 
+*********
+# Proof-of-concept: Molecular data 
+
+## only 16S is visible
+- 16S data from: Diversity of Pico
+- https://collections.biodiversitydata.se/ws/dataResource/dr632 | dr632
+
+1. first time: `delete-records -dr dr632` 
+2. 'Error -> `SolrException: Could not find a healthy node to handle the request., retry? 5`
+
 
 
 # Appendix

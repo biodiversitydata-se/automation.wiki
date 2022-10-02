@@ -103,6 +103,9 @@ uat-manager-1::start_docker_app: INFO - Deployed docker application (i.e. swarm 
 - [2022-10-02] why is only 16S visible (and not 18S ?)
 
 
+# Appendix: troubleshooting biocache
+- https://confluence.csiro.au/display/CIU/Process+overview+and+issues 
+
 # Appendix
 
 ## Appendix; Verify the records - dr7, dr25 and dr29

@@ -1,7 +1,8 @@
 # mirroreum / rstudio
 - has its own repo https://github.com/biodiversitydata-se/mirroreum
 - has its own compose.yml-file (https://github.com/biodiversitydata-se/mirroreum/blob/main/swarm-docker-compose.yml)
-- bas-main :  /home/ubuntu/repos/mirroreum 
+- on bas-main :  /home/ubuntu/repos/mirroreum 
+- conf-file : /home/ubuntu/repos/ala-docker/webserver/mirroreum.conf (`server_name mirroreum.bioatlas.se;` etc)
 
 # Administration of users
 - is done via the https://mirroreum.biodiversitydata.se/ 

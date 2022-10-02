@@ -242,8 +242,7 @@ write(bash_add, file = "accounts/user_add.sh")
 #!/bin/bash
 # execute this script as super user! 
 # (ie chmod +x and sudo ./scriptname.sh)
-sudo useradd -m -s /bin/bash --skel /home/rstudio/skeleton -d /home/rstudio/researchers/firstname.lastname -p `openssl passwd -1 NFzennrC` ingimar.erlingsson
-sudo useradd -m -s /bin/bash --skel /home/rstudio/skeleton -d /home/rstudio/researchers/firstname2.lastname2 -p `openssl passwd -1 pYGuRGhj` ingimar2.erlingsson2
+
 ```
 
 #### Open the Terminal and execute 'accounts/user_add.sh' 

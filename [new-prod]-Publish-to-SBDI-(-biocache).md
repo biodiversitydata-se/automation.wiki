@@ -95,6 +95,8 @@ Creating service solrcloud_solr4
 uat-manager-1::start_docker_app: INFO - Deployed docker application (i.e. swarm stack): solrcloud - OK
 ```
 
+# Questions:
+- [2022-10-02] why is only 16S visible (and not 18S ?)
 
 
 # Appendix

@@ -1,6 +1,16 @@
 # Solr
 - https://solr.apache.org/ 
 
+# Action taken to fix the issue
+- Reload the Solr containers on beta_solr3 and beta_solr1
+
+```
+docker service update --force beta_solr1
+docker service update --force beta_solr2
+docker service update --force beta_solr3
+docker service update --force beta_solr4
+```
+
 # Repo for the compose-file
 - https://github.com/bioatlas/ala-docker/blob/master/swarm-solr-cloud.yml 
 
